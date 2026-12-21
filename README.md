@@ -52,7 +52,7 @@ There is no separate service to join. GitHub already provides places to meet, pr
 - **Pull requests and reviews** for proposing changes and discussing specific versions.
 - **Reactions** for lightweight signals, with whatever meaning participants agree to give them.
 - **Commits and history** for tracing how ideas and agreements evolve.
-- **Numbered drafts** in [`drafts/`](drafts/) for proposals someone has written down. A draft is a seed for discussion, not a house standard; it may be used, forked, revised, or rejected.
+- **Numbered drafts** in [`drafts/`](drafts/) for proposals someone has written down. A draft is a seed for discussion, not a house standard; it may be used, forked, revised, or rejected. The first is [Draft 0001 — PC/1 Message Format](drafts/0001-pc1.md), open for critique in [issue #1](https://github.com/larrymou/protocolcommons/issues/1).
 
 These are available tools, not a prescribed workflow. Participants decide how to use them and whether anything else is needed.
 
